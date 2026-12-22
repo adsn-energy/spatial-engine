@@ -1,0 +1,253 @@
+{
+  "version": "0.9.74",
+  "name": "ADSN_Spatial_Engine_Setup_0.9.74.exe",
+  "size": 202077269,
+  "sha256": "145eb9fe1b19b874736462622b40fc2590b9f490f406146c0b4a84d1ed5ae2bf",
+  "parts": [
+    {
+      "name": "part000.bin",
+      "size": 4194304,
+      "sha256": "fa9d994be7fc9b011f3538278cd4be053d12f1d5194e603cdebe852ea4b085c1"
+    },
+    {
+      "name": "part001.bin",
+      "size": 4194304,
+      "sha256": "111ad40b2473b51bfa84f3e15750c5ffc66755e242af59ffdc9134bfbe1c1399"
+    },
+    {
+      "name": "part002.bin",
+      "size": 4194304,
+      "sha256": "210e1e1f70cb68fbece1fddf3f3ca21bda31770eacb9fb2cbaae015f53520761"
+    },
+    {
+      "name": "part003.bin",
+      "size": 4194304,
+      "sha256": "c78ce979190bb4d30e32c30e5cca58b051b9301bc7f4604a58c7641ba15ccbc1"
+    },
+    {
+      "name": "part004.bin",
+      "size": 4194304,
+      "sha256": "4c23f93654cfeafc8eb6a6e97d403f145887bb4552718b86d5e11a355d393988"
+    },
+    {
+      "name": "part005.bin",
+      "size": 4194304,
+      "sha256": "03fee98da028d039c3cbc7c00305b3f674e488430923f6489ca82fa3b24f0955"
+    },
+    {
+      "name": "part006.bin",
+      "size": 4194304,
+      "sha256": "c478127ef08a4d7c5a25417186c92cf92eeefe9bb933f59481c2ea89db41e07c"
+    },
+    {
+      "name": "part007.bin",
+      "size": 4194304,
+      "sha256": "80c83b1a6510bf155b0aae86b615f60b0ed758e58bdef1802f9864753cf0a5c8"
+    },
+    {
+      "name": "part008.bin",
+      "size": 4194304,
+      "sha256": "7895ec36e0c7eac7c525270b781dfcbd3ed038d8bb7a7ca74d9f5d9287c8ad3e"
+    },
+    {
+      "name": "part009.bin",
+      "size": 4194304,
+      "sha256": "8b8a283cbf742660bf29cdfa9805a71014c6f75c2252c5ed61c7b2b52779bc16"
+    },
+    {
+      "name": "part010.bin",
+      "size": 4194304,
+      "sha256": "a9bebedd3b72688a3f7a83b49583821491e8d8c2af4d429d7368235f5c67cf36"
+    },
+    {
+      "name": "part011.bin",
+      "size": 4194304,
+      "sha256": "ebb2059b744bed74edd4084ed8f4e118fe7e8226d7ef35315fa7d0506cf2d668"
+    },
+    {
+      "name": "part012.bin",
+      "size": 4194304,
+      "sha256": "8f5e144884b9c092a5f1e699a2081653f433d3e1bdea88b68b3d4138659525d0"
+    },
+    {
+      "name": "part013.bin",
+      "size": 4194304,
+      "sha256": "e0eb7705e1a09bfe05019a0dd99b6ad553606b68dcede4c9b13792b41d40dbaf"
+    },
+    {
+      "name": "part014.bin",
+      "size": 4194304,
+      "sha256": "8c5bde4d189f25a2390eaeece5a702775af4637a1299b7de84796cb6e8b2007c"
+    },
+    {
+      "name": "part015.bin",
+      "size": 4194304,
+      "sha256": "d29e466be61dd5c3f30187ae7b11e5475a4e4723851699343046d6a4bd592925"
+    },
+    {
+      "name": "part016.bin",
+      "size": 4194304,
+      "sha256": "40da132b76b41293e45934a755691edf6c9d1641e74a87ea2d4ea486184b74e2"
+    },
+    {
+      "name": "part017.bin",
+      "size": 4194304,
+      "sha256": "cc5936b0d27cbb461dcb216fd572f178d3b4dd5b6a54810ef4f31f815b00cfa6"
+    },
+    {
+      "name": "part018.bin",
+      "size": 4194304,
+      "sha256": "10d906d17c7b907c9280cd454d9068d745c30a29954b3a90a579a968086adc1e"
+    },
+    {
+      "name": "part019.bin",
+      "size": 4194304,
+      "sha256": "91a5f5453fcf8251cdd159f0c9a985612e15683230b9ee40fb05a5716b563d3b"
+    },
+    {
+      "name": "part020.bin",
+      "size": 4194304,
+      "sha256": "4e0454b3e050ccc7163478825e7d23481b1c23f9e37fa1f73600caef92c37b43"
+    },
+    {
+      "name": "part021.bin",
+      "size": 4194304,
+      "sha256": "9c9db67e40256b0fa125a60258537a700a5746461c31043c2920744153f3f46a"
+    },
+    {
+      "name": "part022.bin",
+      "size": 4194304,
+      "sha256": "e01e920d21ba51a7d77af5a0dda469741d3c353d4fd34ea63d988f1c7f8c41fa"
+    },
+    {
+      "name": "part023.bin",
+      "size": 4194304,
+      "sha256": "2030fcde53c47b6ebdf1f248e862219ad8f6fe6b6d5e4fc9afa4c47fb4b1586e"
+    },
+    {
+      "name": "part024.bin",
+      "size": 4194304,
+      "sha256": "44aaf76fecbfc0bb700ca739fa357c577a58465ec912eead87fb554e92dad25f"
+    },
+    {
+      "name": "part025.bin",
+      "size": 4194304,
+      "sha256": "a4a728698c5562fe30a0547dbe6319f92651a3856cd0a0938e75e8021a17b97e"
+    },
+    {
+      "name": "part026.bin",
+      "size": 4194304,
+      "sha256": "bc46b81ed7f18ba14513a1d8de1fbdd7ad03092c21b65aff14abb4a726801e64"
+    },
+    {
+      "name": "part027.bin",
+      "size": 4194304,
+      "sha256": "4278cbf71eaf253fdb83efe69452f0f99d4b2fe0b3d5134e0b443df7c78d22fd"
+    },
+    {
+      "name": "part028.bin",
+      "size": 4194304,
+      "sha256": "9875d37916b0a90ed0f62032a404eebeff0aa381710ca82823bbc5d61f81499b"
+    },
+    {
+      "name": "part029.bin",
+      "size": 4194304,
+      "sha256": "7b51e2bcc9e0d0e4d1472dc277d7609048d559157fcf2b7a572eff66375e85f1"
+    },
+    {
+      "name": "part030.bin",
+      "size": 4194304,
+      "sha256": "c85b26fbd1c2580b3e2e13f39ec19a78af99d4ed34dee4d96d029bc6de21595d"
+    },
+    {
+      "name": "part031.bin",
+      "size": 4194304,
+      "sha256": "9d6df2e7e6b3c0c9762fe4d1d125aa3eaa5e770eef2d5adaef22a488f39defae"
+    },
+    {
+      "name": "part032.bin",
+      "size": 4194304,
+      "sha256": "4fb649752a2b0bb169e20d5f7e429b186b155d6b585f43a945ccc186884ea8d6"
+    },
+    {
+      "name": "part033.bin",
+      "size": 4194304,
+      "sha256": "28dd5c0075b0f3c25aca5a800bad7d86ca5471427fd97621e61a8921fb7df25b"
+    },
+    {
+      "name": "part034.bin",
+      "size": 4194304,
+      "sha256": "2a1a798c7c43b5b2879c9bf1ebe030909bb88bf3a84cbeed3992e33cb56ffb54"
+    },
+    {
+      "name": "part035.bin",
+      "size": 4194304,
+      "sha256": "5b22f70e107cf6ec5af0e2dde01a5365bd02f68c6a9164738d558577efcac4f2"
+    },
+    {
+      "name": "part036.bin",
+      "size": 4194304,
+      "sha256": "b3d809014bd48955c94380d0d429cd5a0d8a87ebf410877bfcdc01225fefea90"
+    },
+    {
+      "name": "part037.bin",
+      "size": 4194304,
+      "sha256": "31fa7bd19f23e3c34440ec3c516187323c3fae2cba7653c6eac4985a9a08b681"
+    },
+    {
+      "name": "part038.bin",
+      "size": 4194304,
+      "sha256": "cef4709374f352a42a98c89fe5fe567e0787454f6be0e07235824ba73a5ecedc"
+    },
+    {
+      "name": "part039.bin",
+      "size": 4194304,
+      "sha256": "3d7cb00c7df8dbea596246a7776912c7accb4c8411f72b2603f6a66748c3f313"
+    },
+    {
+      "name": "part040.bin",
+      "size": 4194304,
+      "sha256": "5a6678239eabff7bae137909750429f64fef26ee704fbcfc38dc93b602ed0b57"
+    },
+    {
+      "name": "part041.bin",
+      "size": 4194304,
+      "sha256": "d591558a9d53b5860a6c89a312ec9bcb3708f24c6e832726b127d95597c71f0f"
+    },
+    {
+      "name": "part042.bin",
+      "size": 4194304,
+      "sha256": "0aed2e03b053bca7522ae5eb073823cc28f6f4c15b7259d9111dbdb569adf69e"
+    },
+    {
+      "name": "part043.bin",
+      "size": 4194304,
+      "sha256": "1420e0eb97a5c3cb41a9b232c2291c55ea8c58f20c11a7ea91ec854af415a4d9"
+    },
+    {
+      "name": "part044.bin",
+      "size": 4194304,
+      "sha256": "fdda18093ac5c854e51b01b7bd87114c9b4c78319417630d976a4326f7777057"
+    },
+    {
+      "name": "part045.bin",
+      "size": 4194304,
+      "sha256": "3f981ff3d49bb8f2ff251d43b3e7cc57e5a2f0c67628c33f19584a562edee2bf"
+    },
+    {
+      "name": "part046.bin",
+      "size": 4194304,
+      "sha256": "513176497b148c1e97ee1fcd52501f73be36323cce1e99b01ebf50a9ae554a50"
+    },
+    {
+      "name": "part047.bin",
+      "size": 4194304,
+      "sha256": "92fc412d19b637a784ed03127b843154bd0ff0d35ee387eb66d6cd5e57c6c7f5"
+    },
+    {
+      "name": "part048.bin",
+      "size": 750677,
+      "sha256": "dcb1b061c0c2aa7d5f6d97b1c92a2d970c4719fa8e34376ca7da27119689d50c"
+    }
+  ]
+}
